@@ -1,0 +1,6 @@
+{
+  "name": "FocusLock",
+  "description": "Free, privacy-first digital wellbeing, app blocker, Shorts/Reels filter, focus timer, and screen-time tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

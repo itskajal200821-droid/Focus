@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="accessibility_service_label">FocusLock App &amp; Reels Blocker</string>
+    <string name="accessibility_service_description">Detects when a blocked app, daily limit, or distracting short-form video section (such as YouTube Shorts or Instagram Reels) is opened so FocusLock can step in and protect your focus. Regular educational YouTube videos remain accessible. All processing stays strictly on your device.</string>
+    <string name="notif_channel_timer_name">Focus Timer</string>
+    <string name="notif_channel_timer_desc">Ongoing countdown for Pomodoro, Deep Focus, and Break sessions</string>
+    <string name="notif_channel_alerts_name">Wellbeing Alerts &amp; Reports</string>
+    <string name="notif_channel_alerts_desc">Daily screen-time reports, study reminders, usage limit warnings, and focus streaks</string>
+</resources>
